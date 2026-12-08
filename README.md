@@ -12,7 +12,7 @@ Refresh-Token alle sieben Tage.
 - [x] Seiten schreiben (statisches HTML, kein Build, keine Abhängigkeiten)
 - [x] GitHub Pages aktiviert, URLs und autorisierte Domain `indextorben.github.io` im Branding eingetragen
 - [x] Zustimmungsbildschirm am 08.12.2026 veröffentlicht (Status: In Produktion)
-- [ ] Beide Google-Konten neu verbinden, damit Token unter dem neuen Status ausgestellt werden
+- [x] Alle vier Verbindungen (Kalender und Gmail, je zwei Konten) am 08.12.2026 neu verbunden
 
 ## Inhalt
 
