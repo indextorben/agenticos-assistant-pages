@@ -10,8 +10,9 @@ Refresh-Token alle sieben Tage.
 ## Aufgaben
 
 - [x] Seiten schreiben (statisches HTML, kein Build, keine Abhängigkeiten)
-- [ ] GitHub Pages aktivieren und URLs im Branding des Cloud-Projekts eintragen
-- [ ] Zustimmungsbildschirm veröffentlichen, danach beide Google-Konten neu verbinden
+- [x] GitHub Pages aktiviert, URLs und autorisierte Domain `indextorben.github.io` im Branding eingetragen
+- [x] Zustimmungsbildschirm am 08.12.2026 veröffentlicht (Status: In Produktion)
+- [ ] Beide Google-Konten neu verbinden, damit Token unter dem neuen Status ausgestellt werden
 
 ## Inhalt
 
