@@ -24,3 +24,8 @@ Refresh-Token alle sieben Tage.
 | `assets/styles.css` | Gemeinsames Stylesheet, hell und dunkel |
 
 Inhaltliche Änderungen gehören in die jeweilige HTML-Datei; es gibt keinen Generator.
+
+## open.html
+
+Weiterleitung vom Terminbriefing in Obsidian (`open.html#v=<Vault>&f=<Pfad>.md`). Vault und Pfad
+stehen hinter dem `#` und werden nicht an den Server geschickt. Die Seite speichert nichts.
