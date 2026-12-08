@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung · AgenticOS Assistant</title>
+<meta name="description" content="Welche Google-Daten der AgenticOS Assistant liest, was mit ihnen geschieht und was den Raspberry Pi verlässt.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <a class="nav-back" href="index.html">AgenticOS Assistant</a>
+
+  <header class="masthead reveal">
+    <p class="kicker">Stand 8. Dezember 2026</p>
+    <h1>Datenschutzerklärung</h1>
+    <p class="lede">Diese Anwendung hat genau einen Nutzer. Sie liest dessen eigene Google-Konten, auf dessen eigenem Gerät, für dessen eigenen Gebrauch. Es gibt keine weiteren Nutzer, deren Daten verarbeitet würden.</p>
+  </header>
+
+  <main>
+
+    <h2 class="reveal" style="--index:1">Wer verarbeitet</h2>
+    <p class="reveal" style="--index:2">Die Anwendung läuft auf einem einzelnen Raspberry Pi im Haushalt ihres Betreibers. Es gibt keinen Server, keinen Mandantenbetrieb und keinen Dienstleister, der die Daten im Auftrag verarbeitet. Kontakt über <a href="https://github.com/indextorben">github.com/indextorben</a>.</p>
+
+    <h2 class="reveal" style="--index:3">Welche Google-Daten gelesen werden</h2>
+    <ul class="reveal" style="--index:4">
+      <li><code>calendar.calendarlist.readonly</code> liest, welche Kalender es gibt, damit der Betreiber auswählen kann, welche gelesen werden dürfen.</li>
+      <li><code>calendar.events.readonly</code> liest Termine aus den ausgewählten Kalendern: Titel, Zeit, Beschreibung, Ort, Teilnehmer.</li>
+      <li><code>calendar.events</code> legt Termine an, ändert und löscht sie, ausschließlich auf ausdrückliche Anweisung des Betreibers.</li>
+      <li><code>gmail.readonly</code> liest Absender, Betreff und die ersten Zeilen ungelesener Nachrichten.</li>
+    </ul>
+    <p class="reveal" style="--index:5">Die Anwendung kann keine E-Mails senden, löschen oder verändern. Dafür fehlt ihr die Berechtigung.</p>
+
+    <h2 class="reveal" style="--index:6">Was das Gerät verlässt</h2>
+    <p class="reveal" style="--index:7">Dies ist der Punkt, auf den es ankommt.</p>
+    <div class="note reveal" style="--index:8">
+      <p><strong>E-Mails verlassen das Gerät nicht.</strong> Die Übersicht über den Posteingang wird nach festen Regeln erzeugt, ohne Sprachmodell. Absender, Betreffe und Textausschnitte werden ausschließlich lokal verarbeitet und an niemanden weitergegeben.</p>
+    </div>
+    <p class="reveal" style="--index:9">Für die Terminvorbereitung wird ein Sprachmodell eines externen Anbieters verwendet. Bevor Termindaten dorthin gehen, ersetzt eine lokale Pseudonymisierung Namen von Personen, Firmennamen, Anschriften und E-Mail-Adressen durch Platzhalter. Der Anbieter sieht die Platzhalter, nicht die echten Werte. Die Zuordnung bleibt auf dem Gerät, und erst dort werden die echten Namen für die Nachricht an den Betreiber wieder eingesetzt. Schlägt die Pseudonymisierung fehl oder erkennt sie nichts, wird kein Modell aufgerufen; dann enthält die Nachricht nur Titel und Uhrzeit.</p>
+
+    <h2 class="reveal" style="--index:10">Speicherung</h2>
+    <p class="reveal" style="--index:11">Zugangstoken und zwischengespeicherte Termine liegen als Dateien auf dem Gerät, lesbar nur für das Betriebskonto (Dateirechte 600). Sie sind nicht zusätzlich verschlüsselt; wer physischen Zugriff auf das Gerät hat, kann sie lesen. Es gibt keine Datenbank in der Cloud, keine Sicherung bei Dritten und keine Weitergabe an Dritte. Daten werden nicht verkauft, nicht für Werbung verwendet und nicht zum Training von Modellen bereitgestellt.</p>
+
+    <h2 class="reveal" style="--index:12">Limited Use</h2>
+    <p class="reveal" style="--index:13">Die Verwendung von Informationen aus Google-APIs durch diese Anwendung folgt der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Limited-Use-Anforderungen.</p>
+
+    <h2 class="reveal" style="--index:14">Zugriff entziehen</h2>
+    <p class="reveal" style="--index:15">Der Zugriff lässt sich jederzeit unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen. Danach liest die Anwendung nichts mehr; die lokal gespeicherten Token werden beim nächsten fehlgeschlagenen Zugriff gelöscht.</p>
+
+  </main>
+
+  <footer class="colophon">
+    <p><a href="index.html">Startseite</a> &middot; <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
